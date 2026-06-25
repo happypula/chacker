@@ -4,11 +4,11 @@
 # ============================================================
 
 # ─── BOT SETTINGS ───────────────────────────────────────────
-BOT_TOKEN = "8845117234:AAE-FPMU5TnGU_YHT4usruoYM01m30BPHdY"   # Get from @BotFather on Telegram
+BOT_TOKEN = ""   # Get from @BotFather on Telegram
 
 # ─── ACCESS CONTROL ─────────────────────────────────────────
 # Leave empty [] to allow all users, or add Telegram user IDs to restrict
-ADMIN_IDS = [7027437672 , 5043522702 ]   # Example: [123456789, 987654321]
+ADMIN_IDS = []   # Example: [123456789, 987654321]
 
 # ─── PERFORMANCE ────────────────────────────────────────────
 MAX_THREADS = 10         # Threads per check job
